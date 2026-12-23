@@ -1,4 +1,12 @@
 {
+  "extraKnownMarketplaces": {
+    "dev-digest": {
+      "source": {
+        "source": "github",
+        "repo": "Grenkin1988/dev-digest-ai-marketplace"
+      }
+    }
+  },
   "enabledPlugins": {
     "sdd-engineering@dev-digest": true,
     "engineering-practices@dev-digest": true,
