@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {
+    "sdd-engineering@dev-digest": true,
+    "engineering-practices@dev-digest": true,
+    "research-tools@dev-digest": true,
+    "architecture-review@dev-digest": true
+  }
+}
